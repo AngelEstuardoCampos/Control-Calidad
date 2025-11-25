@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/Interfaces/CRUDRevision.java</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/web/WEB-INF/dashboard.jsp</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/ModeloDAO/TipoFallaDAO.java</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/Modelo/Usuario.java</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/Interfaces/CRUDTipoFalla.java</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/ModeloDAO/UsuarioDAO.java</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/Filtros/Filtro.java</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/ModeloDAO/RevisionDAO.java</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/Config/Conexion.java</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/ModeloDAO/ProductoDAO.java</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/web/WEB-INF/dashboard-content.jsp</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/web/index.jsp</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/Interfaces/CRUDUsuario.java</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/Interfaces/CRUDProducto.java</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/Modelo/TipoFalla.java</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/Controladores/Controlador.java</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/Modelo/Producto.java</file>
+            <file>file:/C:/Users/MINEDUCYT/Documents/NetBeansProjects/calidadAlimentos/src/java/Modelo/Revision.java</file>
+        </group>
+    </open-files>
+</project-private>
